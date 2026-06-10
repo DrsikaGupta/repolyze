@@ -1,0 +1,1 @@
+#python -m apps.indexer.indexer init-db
