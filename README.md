@@ -217,11 +217,7 @@ python -m apps.indexer.indexer extract-symbols <run_id>
 python -m uvicorn apps.mcp_server.mcp_server.app:app --host 127.0.0.1 --port 7337 --reload
 ```
 
-Swagger UI:
 
-```text
-http://127.0.0.1:7337/docs
-```
 
 ---
 
